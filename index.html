@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هنرستان شهید سیکس تین</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet"
+        type="text/css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">۱۶</div>
+                <div class="logo-text">
+                    <span class="logo-title">هنرستان شهید سیکس تین</span>
+                    <span class="logo-sub">مدرسه‌ای برای آینده</span>
+                </div>
+            </div>
+            <button onclick="openLogin()" class="btn-login">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="1.8">
+                    <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                    <polyline points="10 17 15 12 10 7" />
+                    <line x1="15" y1="12" x2="3" y2="12" />
+                </svg>
+                <span>ورود به سامانه</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="slider" id="slider">
+            <div class="slide active">
+                <img src="media/1.jpg" alt="">
+            </div>
+            <div class="slide">
+                <img src="media/2.jpg" alt="">
+            </div>
+            <div class="slide">
+                <img src="media/3.jpg" alt="">
+            </div>
+
+            <button class="slider-btn prev" onclick="prevSlide()" aria-label="قبلی">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+            </button>
+            <button class="slider-btn next" onclick="nextSlide()" aria-label="بعدی">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+
+            <div class="slider-dots" id="dots"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <span class="section-tag">رشته‌های تحصیلی</span>
+            <h2 class="section-title">رشته‌های هنرستان</h2>
+            <p class="section-desc">مسیر تخصصی خود را انتخاب کنید و آینده‌ای درخشان بسازید</p>
+        </div>
+        <div class="grid-3">
+            <div class="card card-major">
+                <div class="card-icon icon-indigo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="1.6">
+                        <rect x="2" y="4" width="20" height="14" rx="2" />
+                        <line x1="8" y1="21" x2="16" y2="21" />
+                        <line x1="12" y1="18" x2="12" y2="21" />
+                    </svg>
+                </div>
+                <h3>کامپیوتر و برنامه‌نویسی</h3>
+                <p>آموزش زبان‌های برنامه‌نویسی، طراحی وب، پایگاه داده و مهارت‌های نرم‌افزاری</p>
+                <span class="card-badge">۳ سال</span>
+            </div>
+            <div class="card card-major">
+                <div class="card-icon icon-emerald">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="1.6">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                    </svg>
+                </div>
+                <h3>برق و الکترونیک</h3>
+                <p>مبانی برق، مدارهای الکترونیکی، تعمیرات و نصب تجهیزات صنعتی</p>
+                <span class="card-badge">۳ سال</span>
+            </div>
+            <div class="card card-major">
+                <div class="card-icon icon-amber">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="1.6">
+                        <circle cx="12" cy="12" r="3" />
+                        <path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                </div>
+                <h3>مکانیک و ساخت</h3>
+                <p>آشنایی با ماشین‌آلات، نقشه‌کشی صنعتی و فرآیندهای ساخت و تولید</p>
+                <span class="card-badge">۳ سال</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="section-header">
+            <span class="section-tag">تیم آموزشی</span>
+            <h2 class="section-title">اساتید هنرستان</h2>
+            <p class="section-desc">با بهترین معلمان و متخصصان صنعت آشنا شوید</p>
+        </div>
+        <div class="grid-3">
+            <div class="card card-teacher">
+                <div class="teacher-avatar">
+                    <img src="https://i.pravatar.cc/160?img=12" alt="">
+                </div>
+                <h3>استاد احمدی</h3>
+                <span class="teacher-role">دبیر ریاضی</span>
+                <p>۱۵ سال سابقه تدریس در هنرستان‌های فنی و حرفه‌ای، متخصص آموزش ریاضیات کاربردی</p>
+                <div class="teacher-socials">
+                    <span class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </span>
+                    <span class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </span>
+                </div>
+            </div>
+            <div class="card card-teacher">
+                <div class="teacher-avatar">
+                    <img src="https://i.pravatar.cc/160?img=32" alt="">
+                </div>
+                <h3>استاد رضایی</h3>
+                <span class="teacher-role">دبیر برنامه‌نویسی</span>
+                <p>مهندس نرم‌افزار با تجربه صنعتی، مسلط به پایتون، جاوااسکریپت و طراحی وب</p>
+                <div class="teacher-socials">
+                    <span class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </span>
+                    <span class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </span>
+                </div>
+            </div>
+            <div class="card card-teacher">
+                <div class="teacher-avatar">
+                    <img src="https://i.pravatar.cc/160?img=45" alt="">
+                </div>
+                <h3>استاد کریمی</h3>
+                <span class="teacher-role">دبیر برق</span>
+                <p>کارشناس ارشد مهندسی برق، دارای گواهینامه بین‌المللی ایمنی و نصب تجهیزات</p>
+                <div class="teacher-socials">
+                    <span class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </span>
+                    <span class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="contact-box">
+            <div class="contact-header">
+                <span class="section-tag light">ارتباط با ما</span>
+                <h2 class="section-title light">اطلاعات تماس و موقعیت</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.8">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>آدرس</h4>
+                            <p>تهران، خیابان آزادی، کوچه شهید سیکس تین، پلاک ۱۲، هنرستان شهید سیکس تین</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.8">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>شماره‌های تماس</h4>
+                            <p>۰۲۱-۶۶۵۵۴۴۳۳</p>
+                            <p>۰۹۰۲۱۲۳۴۵۶۷</p>
+                            <p>۰۹۰۲۵۳۶۰۴۲۴</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <img src="media/MAP.png" alt="">
+                    <div class="map-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>مشاهده روی نقشه</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo-icon small">۱۶</div>
+                <span>هنرستان شهید سیکس تین</span>
+            </div>
+            <p>© ۱۴۰۵ تمامی حقوق برای هنرستان شهید سیکس تین محفوظ است.</p>
+        </div>
+    </footer>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <button onclick="closeLogin()" class="modal-close" aria-label="بستن">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="1.8">
+                        <rect x="3" y="11" width="18" height="11" rx="2" />
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                </div>
+                <h3>ورود به سامانه</h3>
+                <p>نام کاربری و رمز عبور خود را وارد کنید</p>
+            </div>
+
+            <div class="form-group">
+                <label>نام کاربری</label>
+                <input type="text" id="username" placeholder="نام کاربری" autocomplete="off">
+            </div>
+            <div class="form-group">
+                <label>رمز عبور</label>
+                <input type="password" id="password" placeholder="رمز عبور" autocomplete="off">
+            </div>
+            <p id="loginError" class="login-error">نام کاربری یا رمز عبور نادرست است</p>
+            <button onclick="doLogin()" class="btn-submit">ورود</button>
+        </div>
+    </div>
+
+    <div id="panelsContainer" class="panels-container">
+
+        <div id="panel-student" class="panel">
+            <div class="panel-header">
+                <div>
+                    <span class="panel-tag">پنل کاربری</span>
+                    <h2>پنل دانش‌آموز</h2>
+                </div>
+                <button onclick="closePanels()" class="btn-logout">خروج</button>
+            </div>
+            <div class="grid-2">
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-indigo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                        </svg>
+                    </div>
+                    <h3>دریافت کارنامه</h3>
+                    <p>کارنامه ترم جاری خود را مشاهده و دریافت کنید</p>
+                    <button class="btn-panel">مشاهده کارنامه</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-emerald">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3>نظرات معلمان</h3>
+                    <p>نظرات و بازخورد معلمان درباره عملکرد شما</p>
+                    <button class="btn-panel">مشاهده نظرات</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-amber">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="17 8 12 3 7 8" />
+                            <line x1="12" y1="3" x2="12" y2="15" />
+                        </svg>
+                    </div>
+                    <h3>ارسال جزوه</h3>
+                    <p>جزوه یا فایل درسی خود را ارسال کنید</p>
+                    <button class="btn-panel">ارسال فایل</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-rose">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M12 20h9" />
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                        </svg>
+                    </div>
+                    <h3>ارسال نظر</h3>
+                    <p>نظر یا پیشنهاد خود را با مدرسه در میان بگذارید</p>
+                    <button class="btn-panel">ارسال نظر</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="panel-parent" class="panel">
+            <div class="panel-header">
+                <div>
+                    <span class="panel-tag">پنل کاربری</span>
+                    <h2>پنل والدین</h2>
+                </div>
+                <button onclick="closePanels()" class="btn-logout">خروج</button>
+            </div>
+            <div class="grid-2">
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-indigo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                        </svg>
+                    </div>
+                    <h3>مشاهده کارنامه فرزند</h3>
+                    <p>کارنامه و وضعیت تحصیلی فرزند خود را ببینید</p>
+                    <button class="btn-panel">مشاهده کارنامه</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-emerald">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3>نظرات معلمان</h3>
+                    <p>بازخورد معلمان درباره فرزند شما</p>
+                    <button class="btn-panel">مشاهده نظرات</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-amber">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <h3>ارتباط با مدرسه</h3>
+                    <p>پیام یا درخواست خود را ارسال کنید</p>
+                    <button class="btn-panel">ارسال پیام</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-rose">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M9 11l3 3L22 4" />
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                        </svg>
+                    </div>
+                    <h3>وضعیت حضور</h3>
+                    <p>مشاهده وضعیت حضور و غیاب فرزند</p>
+                    <button class="btn-panel">مشاهده</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="panel-teacher" class="panel">
+            <div class="panel-header">
+                <div>
+                    <span class="panel-tag">پنل کاربری</span>
+                    <h2>پنل معلمین</h2>
+                </div>
+                <button onclick="closePanels()" class="btn-logout">خروج</button>
+            </div>
+            <div class="grid-2">
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-indigo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M12 20h9" />
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                        </svg>
+                    </div>
+                    <h3>وارد کردن نمره</h3>
+                    <p>نمرات دانش‌آموزان را ثبت و ویرایش کنید</p>
+                    <button class="btn-panel">ثبت نمره</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-emerald">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="17 8 12 3 7 8" />
+                            <line x1="12" y1="3" x2="12" y2="15" />
+                        </svg>
+                    </div>
+                    <h3>ارسال جزوه</h3>
+                    <p>جزوه یا فایل آموزشی برای دانش‌آموزان ارسال کنید</p>
+                    <button class="btn-panel">ارسال فایل</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-amber">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3>ثبت نظر</h3>
+                    <p>نظر یا بازخورد خود را درباره دانش‌آموزان ثبت کنید</p>
+                    <button class="btn-panel">ثبت نظر</button>
+                </div>
+                <div class="panel-card">
+                    <div class="panel-card-icon icon-rose">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.6">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                        </svg>
+                    </div>
+                    <h3>گزارش کلاس</h3>
+                    <p>گزارش وضعیت کلاس و دانش‌آموزان را مشاهده کنید</p>
+                    <button class="btn-panel">مشاهده گزارش</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dotsContainer = document.getElementById('dots');
+        const totalSlides = slides.length;
+        let autoSlide;
+
+        slides.forEach((_, i) => {
+            const dot = document.createElement('button');
+            dot.className = 'dot' + (i === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', 'اسلاید ' + (i + 1));
+            dot.onclick = () => goToSlide(i);
+            dotsContainer.appendChild(dot);
+        });
+
+        const dots = document.querySelectorAll('.dot');
+
+        function goToSlide(index) {
+            slides.forEach((s, i) => s.classList.toggle('active', i === index));
+            dots.forEach((d, i) => d.classList.toggle('active', i === index));
+            currentSlide = index;
+        }
+
+        function nextSlide() {goToSlide((currentSlide + 1) % totalSlides);}
+        function prevSlide() {goToSlide((currentSlide - 1 + totalSlides) % totalSlides);}
+        function startAutoSlide() {autoSlide = setInterval(nextSlide, 5500);}
+        function stopAutoSlide() {clearInterval(autoSlide);}
+
+        document.getElementById('slider').addEventListener('mouseenter', stopAutoSlide);
+        document.getElementById('slider').addEventListener('mouseleave', startAutoSlide);
+        startAutoSlide();
+
+        function openLogin() {
+            document.getElementById('loginModal').classList.add('show');
+            document.body.style.overflow = 'hidden';
+            document.getElementById('loginError').classList.remove('show');
+            document.getElementById('username').value = '';
+            document.getElementById('password').value = '';
+        }
+
+        function closeLogin() {
+            document.getElementById('loginModal').classList.remove('show');
+            document.body.style.overflow = '';
+        }
+
+        function doLogin() {
+            const username = document.getElementById('username').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const errorEl = document.getElementById('loginError');
+
+            let role = null;
+            if (username === '1' && password === '1') role = 'student';
+            else if (username === '2' && password === '2') role = 'parent';
+            else if (username === '3' && password === '3') role = 'teacher';
+
+            if (!role) {
+                errorEl.classList.add('show');
+                return;
+            }
+
+            errorEl.classList.remove('show');
+            closeLogin();
+            document.getElementById('panelsContainer').classList.add('show');
+            document.body.style.overflow = 'hidden';
+
+            document.querySelectorAll('.panel').forEach(p => p.classList.remove('show'));
+            document.getElementById('panel-' + role).classList.add('show');
+        }
+
+        function closePanels() {
+            document.getElementById('panelsContainer').classList.remove('show');
+            document.body.style.overflow = '';
+            document.querySelectorAll('.panel').forEach(p => p.classList.remove('show'));
+        }
+
+        document.getElementById('loginModal').addEventListener('click', (e) => {
+            if (e.target === document.getElementById('loginModal')) closeLogin();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {closeLogin(); closePanels();}
+        });
+
+        document.getElementById('password').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') doLogin();
+        });
+    </script>
+
+</body>
+
+</html>
